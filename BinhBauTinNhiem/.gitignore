@@ -1,0 +1,30 @@
+## Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+*.DotSettings
+*.csproj.user
+*.sln.docstates
+*.sln.cache
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+
+## NuGet
+packages/
+*.nupkg
+
+## SQL Server
+*.mdf
+*.ldf
+
+## Windows
+Thumbs.db
+Desktop.ini
